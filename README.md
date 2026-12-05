@@ -8,7 +8,7 @@ Outils perso pour Adobe Illustrator 30.x (Windows).
 2. Fermer Illustrator.
 3. Double-cliquer sur **`Installer.bat`** → accepter la demande d'administrateur → choisir **1. Tout installer**.
 4. Ouvrir Illustrator :
-   - **Fichier > Scripts** → sous-menus 1-Organisation à 9-Production, puis A-SansRisque, B-Controle, C-Variantes
+   - **Fichier > Scripts** → sous-menus 1-Organisation à 9-Production, puis A-SansRisque à G-Retro-Finitions
    - **Fenêtre > Extensions > Mes Outils** → panneau avec un bouton par script
 
 Pour tout retirer : **`Desinstaller.bat`**. Pour mettre à jour : retélécharger et relancer `Installer.bat`.
@@ -67,6 +67,24 @@ Astuce : on peut assigner un raccourci clavier à un script via une action (pann
 | | `DeclinaisonsFormats` | Copies adaptées en carré, story, bannière, A4… (fond étiré, contenu centré) |
 | | `VersionNoirBlanc` | Copie en niveaux de gris, monochrome ou une seule teinte |
 | | `VersionInversee` | Copie pour fond sombre (luminosité inversée, teintes gardées) |
+| D-Retro-Textures | `Pointillisme` | Points aléatoires plus denses dans les ombres (dégradé linéaire / radial), découpés à la forme |
+| | `GrainVintage` | Grain clair/foncé en mode Produit / Superposition |
+| | `TrameLignes` | Lignes droites ou ondulées d'épaisseur variable (gravure, op-art) |
+| | `DecalageRisographie` | 2–3 encres riso décalées en mode Produit |
+| E-Retro-70s | `BandesRetro` | Bandes multicolores qui suivent un tracé (arc-en-ciel 70s par défaut) |
+| | `SoleilRaye` | Soleil en dégradé coupé de bandes de plus en plus épaisses |
+| | `Sunburst` | Rayons alternés, droits ou en spirale |
+| | `DeformationGroovy` | Effet Déformation modifiable, ou vague / gonflement / fonte réels (réversible) |
+| F-Retro-80s | `GrilleSynthwave` | Sol en perspective, ciel dégradé, lueur néon |
+| | `OmbreRetroEmpilee` | Ombres en couches de couleurs, extrusion pleine ou lignes |
+| | `ChromeNeon` | Chrome (4 variantes) ou tube néon avec halo |
+| | `MotifMemphis` | Zigzags, triangles, ronds, confettis, vagues, croix… |
+| G-Retro-Finitions | `PalettesRetro` | 10 palettes 70s / 80s / riso dans le panneau Nuances |
+| | `VHSScanlines` | Scanlines, décalage RVB, bandes de tracking |
+| | `PapierJauni` | Fond crème, taches, vignettage, grain, plis |
+| | `UsureTampon` | Trous et rayures (rendu tampon usé), réversible |
+
+![Aperçu des scripts rétro](docs/apercu-retro.png)
 
 > Les polices Adobe Fonts sont protégées : elles sont listées mais ne peuvent pas être copiées.
 
