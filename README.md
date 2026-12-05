@@ -8,7 +8,7 @@ Outils perso pour Adobe Illustrator 30.x (Windows).
 2. Fermer Illustrator.
 3. Double-cliquer sur **`Installer.bat`** → accepter la demande d'administrateur → choisir **1. Tout installer**.
 4. Ouvrir Illustrator :
-   - **Fichier > Scripts** → sous-menus 1-Organisation à 9-Production
+   - **Fichier > Scripts** → sous-menus 1-Organisation à 9-Production, puis A-SansRisque, B-Controle, C-Variantes
    - **Fenêtre > Extensions > Mes Outils** → panneau avec un bouton par script
 
 Pour tout retirer : **`Desinstaller.bat`**. Pour mettre à jour : retélécharger et relancer `Installer.bat`.
@@ -55,6 +55,18 @@ Astuce : on peut assigner un raccourci clavier à un script via une action (pann
 | 9-Production | `InfosDocument` | Rapport complet du document (export .txt) |
 | | `SurfaceLongueur` | Surface, périmètre et calcul de devis |
 | | `SauvegardeVersionnee` | Copies v01, v02… + journal des modifications, réouverture d'une version |
+| A-SansRisque | `Instantane` | Photos de la sélection sur un calque caché, restaurables à tout moment (même après réouverture) |
+| | `AplatirReversible` | Décompose aspect, textes, symboles, contours… relancer sur le groupe « ⟲ » pour revenir |
+| | `VectoriserContoursReversible` | Vectorise les contours (+ fusion optionnelle), réversible |
+| | `PathfinderReversible` | Union, soustraction, intersection, division… réversible |
+| B-Controle | `ModeEssai` | Mettre à l'essai → modifier → comparer AVANT/APRÈS → garder ou revenir |
+| | `SauvegardeAuto` | Réglages : copie de sécurité automatique avant les scripts qui modifient ou exportent |
+| | `VerrouillerProtege` | Protège logo / mentions : verrouillage + vérification (déplacé, modifié, supprimé) |
+| | `Comparer2Versions` | Différences avec une autre version + superposition en transparence |
+| C-Variantes | `DeclinaisonsCouleurs` | Copies du plan de travail recolorées par palette |
+| | `DeclinaisonsFormats` | Copies adaptées en carré, story, bannière, A4… (fond étiré, contenu centré) |
+| | `VersionNoirBlanc` | Copie en niveaux de gris, monochrome ou une seule teinte |
+| | `VersionInversee` | Copie pour fond sombre (luminosité inversée, teintes gardées) |
 
 > Les polices Adobe Fonts sont protégées : elles sont listées mais ne peuvent pas être copiées.
 
