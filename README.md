@@ -2,6 +2,19 @@
 
 Outils perso pour Adobe Illustrator 30.x (Windows).
 
+## ⚡ Installation rapide
+
+1. Télécharger le dépôt (bouton **Code > Download ZIP**) et le dézipper.
+2. Fermer Illustrator.
+3. Double-cliquer sur **`Installer.bat`** → accepter la demande d'administrateur → choisir **1. Tout installer**.
+4. Ouvrir Illustrator :
+   - **Fichier > Scripts** → sous-menus 1-Organisation, 2-Couleurs, 3-Export, 4-Creation, 5-Polices
+   - **Fenêtre > Extensions > Mes Outils** → panneau avec un bouton par script
+
+Pour tout retirer : **`Desinstaller.bat`**. Pour mettre à jour : retélécharger et relancer `Installer.bat`.
+
+L'installation manuelle est décrite ci-dessous.
+
 ## 1. Scripts (`scripts/`)
 
 **Installation** : copier le contenu de `scripts/` (les sous-dossiers) dans
@@ -41,7 +54,7 @@ Astuce : on peut assigner un raccourci clavier à un script via une action (pann
 3. Redémarrer Illustrator → **Fenêtre > Extensions > Mes Outils**.
 
 Le panneau (HTML/JS) appelle `panel/host.jsx` via `CSInterface.evalScript`.
-Copier `CSInterface.js` depuis https://github.com/Adobe-CEP/CEP-Resources (dossier `CEP_12.x`) dans `panel/js/`.
+`CSInterface.js` (Adobe, CEP 12) est inclus. Le panneau liste automatiquement les scripts copiés dans son sous-dossier `scripts/`.
 
 ## Docs
 - Référence scripting : https://ai-scripting.docsforadobe.dev/

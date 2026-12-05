@@ -27,3 +27,22 @@ function aleatoireCouleurs() {
     }
     return n + " objet(s) recoloré(s)";
 }
+
+// --- Lanceur de scripts ---
+// Renvoie "Catégorie|Nom|chemin" séparés par des retours à la ligne.
+function listerScripts(racine) {
+    var dossier = new Folder(racine), out = [];
+    if (!dossier.exists) return "";
+    var cats = dossier.getFiles(function (f) { return f instanceof Folder; });
+    cats.sort(function (a, b) { return a.name < b.name ? -1 : 1; });
+    for (var i = 0; i < cats.length; i++) {
+        var fichiers = cats[i].getFiles("*.jsx");
+        fichiers.sort(function (a, b) { return a.name < b.name ? -1 : 1; });
+        for (var j = 0; j < fichiers.length; j++)
+            out.push(decodeURI(cats[i].name) + "|" + decodeURI(fichiers[j].name).replace(/\.jsx$/i, "") + "|" + fichiers[j].fsName.replace(/\\/g, "/"));
+    }
+    return out.join("\n");
+}
+function lancerScript(chemin) {
+    try { $.evalFile(new File(chemin)); return ""; } catch (e) { return "Erreur : " + e.message; }
+}
