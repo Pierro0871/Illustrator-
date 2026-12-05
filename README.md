@@ -2,18 +2,35 @@
 
 Outils perso pour Adobe Illustrator 30.x (Windows).
 
-## 1. Scripts (`scripts/*.jsx`) : le plus simple
+## 1. Scripts (`scripts/`)
 
-Installation : copier les `.jsx` dans
+**Installation** : copier le contenu de `scripts/` (les sous-dossiers) dans
 `C:\Program Files\Adobe\Adobe Illustrator 2026\Presets\fr_FR\Scripts\`
-puis redémarrer Illustrator → menu **Fichier > Scripts**.
-Ou sans installation : **Fichier > Scripts > Autre script…** (Ctrl+F12).
+puis redémarrer Illustrator → **Fichier > Scripts** (un sous-menu par dossier).
+Sans installation : **Fichier > Scripts > Autre script…** (Ctrl+F12).
 
-| Script | Rôle |
-|---|---|
-| `RenommerCalques.jsx` | Renomme tous les calques avec un préfixe + numéro |
-| `ExporterPlanchesPNG.jsx` | Exporte chaque plan de travail en PNG dans un dossier |
-| `CouleursDocument.jsx` | Liste les couleurs de remplissage utilisées dans la sélection |
+Astuce : on peut assigner un raccourci clavier à un script via une action (panneau Actions > Insérer une option de menu).
+
+| Dossier | Script | Rôle |
+|---|---|---|
+| 1-Organisation | `Nettoyeur` | Supprime calques vides, points isolés, textes vides, objets masqués, nuances et symboles inutilisés |
+| | `RenommageEnLot` | Chercher/remplacer, préfixe, suffixe, numérotation (calques, plans de travail, objets) |
+| | `GrilleAutomatique` | Dispose la sélection en grille (colonnes, espacements) |
+| | `RepartitionCercle` | Répartit la sélection sur un cercle ou un arc |
+| 2-Couleurs | `ExtracteurPalette` | Couleurs de la sélection → groupe de nuances + planche HEX/RVB/CMJN |
+| | `RemplacementGlobal` | Remplace une couleur par une autre dans tout le document (avec tolérance) |
+| | `VariantesAleatoires` | Recolore aléatoirement depuis une palette HEX |
+| | `VerificateurContraste` | Ratio de contraste WCAG entre texte et fond (AA / AAA) |
+| 3-Export | `ExportMultiFormats` | PNG 1x/2x/3x, JPG, SVG, PDF en une fois |
+| | `ExportParCalque` | Un fichier PNG/SVG par calque, recadré sur son contenu |
+| | `ExportIcones` | Chaque plan de travail en PNG 16→512 px (+ SVG) |
+| | `PDFImprimeur` | Vérifications (CMJN, textes, liens, filets) puis PDF/X avec fonds perdus |
+| 4-Creation | `GenerateurMotifs` | Semis aléatoire des objets sélectionnés (taille, rotation, opacité) |
+| | `CotationAutomatique` | Cotes largeur/hauteur en mm, cm, px ou pt |
+| | `PreparationDecoupe` | Textes vectorisés, contour CutContour, doublons supprimés, longueur de coupe |
+| 5-Polices | `RangerPolices` | Copie les polices (du document ou toutes) dans des dossiers par famille, lettre ou catégorie + liste |
+
+> Les polices Adobe Fonts sont protégées : elles sont listées mais ne peuvent pas être copiées.
 
 ## 2. Panneau CEP (`panel/`) : une fenêtre dans Illustrator
 
