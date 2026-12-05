@@ -8,7 +8,7 @@ Outils perso pour Adobe Illustrator 30.x (Windows).
 2. Fermer Illustrator.
 3. Double-cliquer sur **`Installer.bat`** → accepter la demande d'administrateur → choisir **1. Tout installer**.
 4. Ouvrir Illustrator :
-   - **Fichier > Scripts** → sous-menus 1-Organisation, 2-Couleurs, 3-Export, 4-Creation, 5-Polices
+   - **Fichier > Scripts** → sous-menus 1-Organisation à 9-Production
    - **Fenêtre > Extensions > Mes Outils** → panneau avec un bouton par script
 
 Pour tout retirer : **`Desinstaller.bat`**. Pour mettre à jour : retélécharger et relancer `Installer.bat`.
@@ -42,6 +42,19 @@ Astuce : on peut assigner un raccourci clavier à un script via une action (pann
 | | `CotationAutomatique` | Cotes largeur/hauteur en mm, cm, px ou pt |
 | | `PreparationDecoupe` | Textes vectorisés, contour CutContour, doublons supprimés, longueur de coupe |
 | 5-Polices | `RangerPolices` | Copie les polices (du document ou toutes) dans des dossiers par famille, lettre ou catégorie + liste |
+| 6-Texte | `NumerotationAuto` | Duplique un modèle en grille et remplace `###` par 001, 002… |
+| | `RemplacerPolice` | Remplace une famille par une autre en gardant les graisses |
+| | `VectoriserSauvegarde` | Vectorise les textes, garde les originaux sur un calque masqué, **restauration possible** |
+| 7-Formes | `EffetFaitMain` | Déforme légèrement les tracés (original conservé sur un calque masqué) |
+| | `FormesAleatoires` | Blobs, étoiles, polygones irréguliers avec palette |
+| | `HalftoneVectoriel` | Trame de points / carrés / losanges / lignes en dégradé, découpée à la forme |
+| | `QRCode` | QR code vectoriel : URL, texte, Wi-Fi, e-mail, téléphone, SMS |
+| 8-MiseEnPage | `PlanParObjet` | Un plan de travail autour de chaque objet |
+| | `ReperesAuto` | Marges, colonnes, rangées, fonds perdus, centre |
+| | `PlancheMockup` | Planche de présentation de tous les plans de travail |
+| 9-Production | `InfosDocument` | Rapport complet du document (export .txt) |
+| | `SurfaceLongueur` | Surface, périmètre et calcul de devis |
+| | `SauvegardeVersionnee` | Copies v01, v02… + journal des modifications, réouverture d'une version |
 
 > Les polices Adobe Fonts sont protégées : elles sont listées mais ne peuvent pas être copiées.
 
